@@ -1,6 +1,6 @@
 ## Hello there, I am Thawan 👋
 
-### Full-Stack developer and a C/C++ Student
+### Software Engineer and a 42 Student
 
 ![languages](https://img.shields.io/static/v1?label=&message=languages:&color=111&style=flat-square)
 ![C](https://img.shields.io/static/v1?logo=c&label=&message=c&color=36465D&logoColor=AAA&style=flat-square)
@@ -15,7 +15,7 @@
 
 - 🔭 Software Engineer;</br>
 - 📚 Cadet at [42 São Paulo](https://www.42sp.org.br/);</br>
-- 🛠 I am developing [WebServ](https://github.com/thawansilva/WebServ) of 42 São Paulo School. </br>
+- 🛠 I am developing [WebServ](https://github.com/thawansilva/WebServ) of 42 São Paulo School and learning about Golang;</br>
 
 Let's connect, it will be a pleasure :)
 
