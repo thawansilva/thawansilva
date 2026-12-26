@@ -13,9 +13,9 @@
 ![vim](https://img.shields.io/static/v1?logo=vim&label=&message=vim&color=36465D&logoColor=AAA&style=flat-square)
 ![git](https://img.shields.io/static/v1?logo=git&label=&message=git&color=36465D&logoColor=AAA&style=flat-square)
 
-- 🔭 Software Engineer;</br>
+- 🔭 Full Stack Engineer at [Credix](https://credix.finance/);</br>
 - 📚 Cadet at [42 São Paulo](https://www.42sp.org.br/);</br>
-- 🛠 I am developing [WebServ](https://github.com/thawansilva/WebServ) of 42 São Paulo School and learning about Golang;</br>
+- 🛠 I am developing [Transcendence Project](https://github.com/thawansilva) of 42 São Paulo School;</br>
 
 Let's connect, it will be a pleasure :)
 
@@ -23,12 +23,12 @@ Let's connect, it will be a pleasure :)
 [![Portfolio](https://img.shields.io/static/v1?label=&message=Portfolio&color=4500E0&style=flat-square)](https://thawanps.vercel.app/)
 [![Medium Articles](https://img.shields.io/static/v1?label=&message=Medium&color=333&style=flat-square)](https://medium.com/@twnpsilva)
 
-##  ![](https://geps.dev/progress/85.71) 42 São Paulo's Common Core Progress:
+##  ![](https://geps.dev/progress/90.47) 42 São Paulo's Common Core Progress:
 
 ✅ **Milestone 0:** [Libft](https://github.com/thawansilva/libft)  
 ✅ **Milestone 1:** [printf](https://github.com/thawansilva/ft_printf), [get_next_line](https://github.com/thawansilva/get_next_line), Born2BeRoot  
 ✅ **Milestone 2:** [fdf](https://github.com/thawansilva/FDF), [push_swap](https://github.com/thawansilva/push_swap), [pipex](https://github.com/thawansilva/pipex), Exam2    
 ✅ **Milestone 3:** [philosophers](https://github.com/thawansilva/philosophers), [minishell](https://github.com/thaperei-hermarti/minishell), Exam3      
 ✅ **Milestone 4:** NetPractice, [MiniRT](https://github.com/thaperei-hermarti/minirt), [CPP00-CPP04](https://github.com/thawansilva/cpp_modules), Exam4     
-🟨 **Milestone 5:** Webserv, [Inception](https://github.com/thawansilva/inception), [CPP05-CPP09](https://github.com/thawansilva/cpp_modules), Exam5    
+✅ **Milestone 5:** [Webserv](https://github.com/thaperei-hermarti/webserv), [Inception](https://github.com/thawansilva/inception), [CPP05-CPP09](https://github.com/thawansilva/cpp_modules), Exam5    
 🟨 **Milestone 6:** ft_transcendence, Exam6
